@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body {
+        font-family: sans-serif;
+        background: linear-gradient(to right, #ead9dd, #d1e1e4); 
+        display: flex;
+        Justify-content: center; 
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+}
+    .container {
+        background-color: white;
+        padding: 30px 40px;
+        border: solid #9e4949;
+        border-radius: 15px;
+        box-shadow: 0 4px 20px Creba(0, 0, 0, 0.2);
+        text-align: center;
+    }
+    h2 {
+        color: rgb (82, 11, 40);
+    }
+     input[type="number"] {
+        padding: 10px; 
+        width: 200px; 
+        font-size: 16px; 
+        border: 1px solid #9e4949;
+        border-radius: 8px; 
+        margin-top: 10px; 
+        margin-bottom: 15px;
+        }
+        button {
+        padding: 10px 20px;
+        font-size: 16px;
+        color: rpb(93, 7, 37);
+        border: 1px solid #9e4949; 
+        border-radius: 8px;
+        cursor: pointer;
+        transition: background-color 0.2s;
+        }
+</style>
+<body>
+    <div class="container">
+        <h2>โปรแกรมยกกำลังสอง</h2>
+        
+        <input type="number" id="numberinput" placeholder="กรอกตัวเลข">
+        <br>
+        <button onclick="calculateSqare()">คำนวณ</button>
+        <p id="result"></p>
+    </div>
+    <script>
+        function calculateSqare() {
+        const number = document.getElementById ("numberinput"). value;
+        const square = number * number;
+        document.getElementById ("result").innerText = "ผลลัพธ์ :" + square;
+    }
+    </script>
+</body>
+</html>
